@@ -1,0 +1,58 @@
+# ===================================================================
+# FRAMEWORK WEB & SERVEUR
+# ===================================================================
+fastapi>=0.115.0                 # Framework web asynchrone
+uvicorn[standard]>=0.30.0        # Serveur ASGI (avec rechargement auto)
+python-multipart>=0.0.9          # Pour gérer les formulaires multipart (upload de fichiers)
+
+# ===================================================================
+# BASE DE DONNÉES & ORM
+# ===================================================================
+sqlalchemy>=2.0.30               # ORM asynchrone
+asyncpg>=0.29.0                  # Driver PostgreSQL asynchrone
+alembic>=1.13.0                  # Migrations de schéma
+
+# ===================================================================
+# VALIDATION & CONFIGURATION
+# ===================================================================
+pydantic>=2.0.0                  # Validation des données
+pydantic-settings>=2.0.0         # Gestion des variables d'environnement
+python-dotenv>=1.0.0             # Chargement du fichier .env
+email-validator>=2.1.0           # Validation des emails (pour Pydantic EmailStr)
+
+# ===================================================================
+# SÉCURITÉ & AUTHENTIFICATION
+# ===================================================================
+passlib[bcrypt]>=1.7.4           # Hachage des mots de passe (bcrypt)
+argon2-cffi>=21.3.0              # Argon2 (plus sécurisé, pas de limite 72 octets)
+python-jose[cryptography]>=3.3.0 # JWT
+cryptography>=41.0.0             # Chiffrement (utilisé par python-jose)
+
+# ===================================================================
+# UTILITAIRES & LOGGING
+# ===================================================================
+python-json-logger>=2.0.0        # Logs en JSON (optionnel, pour production)
+python-dateutil>=2.8.2           # Manipulation avancée des dates (utilisé par date-fns côté frontend, mais gardé pour cohérence)
+
+# ===================================================================
+# TESTS
+# ===================================================================
+pytest>=8.0.0                    # Framework de test
+pytest-asyncio>=0.23.0           # Support asynchrone pour pytest
+httpx>=0.27.0                    # Client HTTP asynchrone (pour tester les endpoints)
+pytest-cov>=4.1.0                # Couverture de code
+
+# ===================================================================
+# OUTILS DE DÉVELOPPEMENT (optionnels, mais recommandés)
+# ===================================================================
+black>=24.0.0                    # Formateur de code
+isort>=5.13.0                    # Tri des imports
+flake8>=7.0.0                    # Linting
+mypy>=1.8.0                      # Vérification statique des types (optionnel)
+pre-commit>=3.5.0                # Hooks Git pour la qualité du code
+
+# ===================================================================
+# EMAIL (optionnel, pour envoyer des emails)
+# ===================================================================
+aiosmtplib>=3.0.0                # Envoi d'emails asynchrone (si vous voulez un SMTP)
+# fastapi-mail>=0.2.0            # Alternative plus haute niveau
